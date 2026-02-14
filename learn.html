@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benjamin-portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.navbar2{
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    border-radius: 10px;
+    background-color: pink;
+    height: 10vh;
+    width: 100vw;
+    color: black;
+    position: relative;
+    left: 0%;
+}
+
+
+#image{
+    border: none;
+    border-radius: 150px;
+}
+.image1{
+    background-color: antiquewhite;
+    /*box-shadow: 8px 8px 20px;*/
+    filter: drop-shadow(2px 2px 40px blue);
+    width: 700px;
+    height: 30vh;
+    border-radius: 70px;
+    margin: 1rem;
+    position: relative;
+    left: 300px;
+}
+
+.image1:hover{
+    transform: translate(1,1);
+    transition: 2s ease-in;
+}
+body{
+    background-color: black;
+    color: white;
+}
+
+.images2{
+    display: flex;
+    gap: 8px;
+    border-radius: 20%;
+    border-radius: 50%;
+}
+#whatsup{
+    border-radius: 80px;
+    height: 40px;
+    width: 40px;
+}
+#whatsup:hover{
+    transform: translate(1,1);
+    transition: 2s ease-in;
+    color: antiquewhite;
+    background-color: black;
+}
+#insta{
+    border-radius: 100px;
+    height: 40px;
+    width: 40px;
+}
+#tiktok{
+    border-radius: 100px;
+    height: 40px;
+    width: 40px;
+}
+#facebook{
+    border-radius: 100px;
+    height: 40px;
+    width: 40px;
+}
+#snap{
+    border-radius: 100px;
+    height: 40px;
+    width: 40px;
+}
+ul{
+    display: grid;
+    gap: 1%;
+    list-style: none;
+
+}
+.footer-link{
+    display: flex;
+}
+footer{
+    width: 100%;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+    background-color: antiquewhite;
+    color: rgb(238, 6, 6);
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    grid-template-columns: repeat(4, 1fr);
+    position: static;
+    bottom: 0%
+}
+h1{
+    font-size: larger;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 300px;
+    color: burlywood;
+}
+footer:hover{
+    transform: translate(1,1);
+    transition: 2s ease-in;
+    color: antiquewhite;
+    background-color: black;
+}
+main{
+    display: flex;
+    gap: 1.5rem;
+    position: relative;
+    left: 300px;
+    filter: drop-shadow(1px 1px 20px pink);
+}
+main:hover{
+    transform: scale(1,1);
+    transition: all 2s;
+}
+button{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    left: 800px;
+    width: 60px;
+    height: 2.5rem;
+    border-radius: 15px;
+    border: none;
+}
+.text{
+    display: grid;
+    position: absolute;
+    top: 100px;
+    right: 90px;
+    height: 50%;
+    color: black;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: larger;
+}
+
+.about{
+    background-color: black;
+    color: white;
+    width: 200px;
+    border: none;
+    border-radius: 15px;
+    text-align: center;
+}
+span{
+    color: wheat;
+    font-size: larger;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 300;
+}
+.contact{
+    background-color: black;
+    color: white;
+    width: 90vw;
+    height: 40vh;
+    align-items: center;
+    border: none;
+    display: grid;
+    margin: 10px;
+    border-radius: 15px;
+    text-align: center;
+    filter: drop-shadow(2px 2px 40px blue);
+}
+label{
+    display: flex;
+    position: relative;
+    left: 100px;
+}
+input{
+    width: 300px;
+    height: 2rem;
+    border: none;
+    border-radius: 10px;
+}
+#message{
+    height: 4.5rem;
+}
+form{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 1.5rem;
+    position : relative;
+    right: 4%;
+    align-items: center;
+    justify-content: center;
+}
+
+.skills{
+    background-color: black;
+    color: white;
+    width: 200px;
+    border: none;
+    border-radius: 15px;
+    text-align: center;
+}
+.project{
+    background-color: black;
+    color: white;
+    width: 200px;
+    border: none;
+    border-radius: 15px;
+    text-align: center;
+}
+.best-all{
+    background-color: black;
+    color: white;
+    width: 200px;
+    border: none;
+    border-radius: 15px;
+    text-align: center;
+}
+</style>
+<body>
+
+    <div class="container-wrap">
+        <head>
+        </head>
+            <h2 class="logo"></h2>
+                <div class="navbar">
+                    <!--h2 class="logo"><img src="/public/brand.jfif" width="90px" height="90px" alt=""-----></h2>
+                    <nav>
+                        <ul class="navbar2">
+                            <li><a href="#image">HOME</a></li>
+                            <li><a href="#ABOUT US">ABOUT</a></li>
+                            <li><a href="#CONTACT">CONTACT</a></li>
+                            <li><a href="#SERVICES">SKILLS</a></li>
+                            <LI><a href="#Explore">PROJECT</a></LI>
+                        </ul>
+                    </nav>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                <div class="image1">
+            <img id="image" src="/public/1363.jpg" width="200px" alt="">
+            <div class="text">
+                <h3>hello, my name is</h3>
+                <h2>Benjamin Menge</h2>
+                <h3>i'm a junior web Developer.....</h3>
+            </div>
+            </div>
+        <main>
+            <div class="home">
+            <h1 id="image"></h1>    
+            </div>
+            
+            <div class="about">
+                <h1 id="ABOUT US"> ABOUT</h1>
+                <h4>
+                    i'm a student in the university of cross river state, Calabar,
+                    and am a junior web Developer,i'm looking forward to land a job in a tech company.
+                </h4>
+            </div>
+
+            <div class="skills"> 
+            <h1 id="SERVICES">SKILLS</h1>
+            <div class="top-skill">
+                <h4>
+                    i have learned and master 
+                    <span>CSS,</span>
+                    <span>HTML,</span>
+                    <span>JAVASCRIPT, and</span>
+                    <span>PYTHON</span>
+                </h4>
+            </div>
+            </div>
+            
+            <div class="project">
+            <h1 id="Explore">PROJECT</h1>
+            <div class="top-project">
+                <h4>
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minima, explicabo.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro, ullam.
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus, corporis.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias.
+                </h4>
+            </div>
+            </div>
+            <div class="best-all">
+                    <h2>best-project so far</h2>
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minima, explicabo.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro, ullam.
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus, corporis.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias.
+            </div>
+        </main>
+        
+            <div class="contact">
+            <h1 id="CONTACT">CONTACT</h1> 
+            <h3>let build something say-hi</h3>
+            <div class="form">
+                <form id="form">
+                    <label for="yourname">YourNamne</label>
+                    <input id="name" type="text" placeholder="YourName">
+                    <label for="email">email</label>
+                    <input id="email" type="email" placeholder="Email">
+                    <label for="Subject">Subject</label>
+                    <input id="subject" type="subject" placeholder="project, question OR applicantion">
+                    <label for="message">message</label>
+                    <input id="message" type="message" placeholder="tell me more about yourself">
+                    <button id="submit">send</button>
+                </form>
+            </div>
+            </div>
+    </div>
+    <footer>
+        <div class="social-link">
+            <ul>
+                <div class="images2">
+                    <li><a href="https://www.whatsapp.com"><img id="whatsup" src="/public/whatsapp.jfif" width="100px" alt="WhatsApp"></a></li>
+                    <li><a href="https://www.instagram.com"><img id="insta" src="/public/instagram.jfif" width="100px" alt="Instagram"></a></li>
+                    <li><a href="https://www.tiktok.Bencode5.com"><img id="tiktok" src="/public/tiktok.png" width="100px" alt="TikTok"></a></li>
+                    <li><a href="https://www.facebook.com"><img id="facebook" src="/public/facebook.jfif" width="100px" alt="Facebook"></a></li>
+                    <li><a href="https://snapchart.com"><img id="snap" src="/public/snap.png" width="100px" alt="SnapChart"></a></li>
+                    </div>
+                    </ul>
+                </div>
+                <div class="footer-link">
+                    <ul>
+                        <li><a href="https://www.API.com">API</a></li>
+                        <li><a href="https://www.FQL.com">FQI</a></li>
+                        <li><a href="https://www.listas.com">Listas</a></li>
+                        <li><a href="https://www.Reportes.com">Reportes</a></li>
+                    </ul>
+                    <div class="reports">
+                    <h4>
+                        <ul>
+                            <li><a href="https://www.Blog.com">Blog</a></li>
+                            <li><a href="https://www.Newsletter.com">Newsletter</a></li>
+                            <li><a href="https://www.Assets.com">Assets</a></li>
+                        </ul>
+                    </h4>
+                    </div>
+                </div>
+                <ADdress>
+                    Phone No: +08166684204
+                    city: Calabar south
+                </ADdress>
+            </footer>
+    <script src="script.js" src="https://cdn. jsdeliver. net/npm
+    /emailjs-com@3/dist/email.min.js">
+    (function(){
+    emailjs.init("YOUR_PUBLIC_KEY");
+})();
+
+const form = document.getElementById("form");
+const send = document.getElementById("submit");
+
+
+emailjs.sendform(
+    "YOUR_SERVICES_ID",
+    "YOUR_TEMPLATE_ID",
+    this
+)
+
+.then(function(){
+    alert("message send successful")
+}), function (error){
+    try{
+        alert("error")
+    }catch(error){
+        alert("can not send message")
+    }
+}
+        </script>
+</body>
+</html>
